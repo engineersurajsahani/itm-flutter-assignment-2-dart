@@ -6,9 +6,9 @@ This repository contains solutions to all **25 practice questions** on **Dart Co
 
 ## 📁 Repository Structure
 
-- `q1.dart` to `q25.dart`: Individual solution file for each practice question.
-- `all_questions.txt`: Plain text file containing all 25 practice questions.
-- `README.md`: Index and overview of all questions and solutions.
+-  to : Individual solution file for each practice question.
+- : Single executable Dart file containing all 25 solutions combined.
+- : Index and overview of all questions and solutions.
 
 ---
 
@@ -47,11 +47,7 @@ This repository contains solutions to all **25 practice questions** on **Dart Co
 ## 🚀 How to Run
 
 ### Run individual question:
-```bash
-dart q1.dart
-```
+
 
 ### Run all questions at once:
-```bash
-dart all_questions.dart
-```
+

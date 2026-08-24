@@ -10,12 +10,14 @@ void main() {
     print('Country: $country');
   }
 
-  print('\nIterating over values:');
+  print('
+Iterating over values:');
   for (String capital in capitals.values) {
     print('Capital: $capital');
   }
 
-  print('\nIterating over entries:');
+  print('
+Iterating over entries:');
   for (MapEntry<String, String> entry in capitals.entries) {
     print('Country: ${entry.key}, Capital: ${entry.value}');
   }

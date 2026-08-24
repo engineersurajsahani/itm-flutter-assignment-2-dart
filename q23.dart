@@ -6,6 +6,7 @@ void main() {
     print(color);
   }
 
-  print('\nIterating using forEach method:');
+  print('
+Iterating using forEach method:');
   colors.forEach((color) => print(color));
 }

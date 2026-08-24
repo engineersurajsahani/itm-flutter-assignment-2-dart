@@ -10,7 +10,8 @@ void main() {
   print('Original Map (number -> square): $numberSquares');
   print('Swapped Map (square -> number): $swappedMap');
 
-  print('\nIterating with forEach:');
+  print('
+Iterating with forEach:');
   numberSquares.forEach((key, value) {
     print('Square of $key is $value');
   });

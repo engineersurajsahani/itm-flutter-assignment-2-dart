@@ -6,6 +6,7 @@ void main() {
     print(fruit);
   }
 
-  print('\nUsing forEach method:');
+  print('
+Using forEach method:');
   fruits.forEach((fruit) => print(fruit));
 }
